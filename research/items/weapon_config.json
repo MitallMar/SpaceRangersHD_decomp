@@ -1,0 +1,401 @@
+{
+  "range_level_factors": [
+    0.9,
+    0.95,
+    0.95,
+    1.0,
+    1.0,
+    1.05,
+    1.05,
+    1.1
+  ],
+  "damage_scale_by_level_source": "Items.Weapon.Stats.<n>.mWeaponDamage (per weapon, 8 values)",
+  "ammo_capacity_formula": "if ShotType in [Torpedo, Missile, Rocket]: TechLevel*5+25",
+  "cost_formula": "RoundAndTruncateToTens(RemapClamped(weapon.AverageSize/Weight,0.5,2,1,2) * RemapClamped(Level,1,8,1,4) * kCost * 250 * OwnerInfo[Owner].FuelPriceFactor)",
+  "availability_by_n": {
+    "13": "waNotSoldAndNodeRepair",
+    "14": "waNotSoldAndNodeRepair",
+    "15": "waNotSoldAndNodeRepair",
+    "16": "waPirateOnly",
+    "17": "waPirateOnly",
+    "18": "waPirateOnly"
+  },
+  "weapons": {
+    "W01": {
+      "n": 1,
+      "item_type_index": 50,
+      "name_ru": "Промышленный лазер",
+      "name_en": "Industrial Laser",
+      "stats": {
+        "AverageRadius": "0300",
+        "AverageSize": "030",
+        "DamageSet": "Energy",
+        "MaxDamage": "015",
+        "MinDamage": "010",
+        "MiningFactor": "1",
+        "ShotType": "Normal",
+        "Speed": "065",
+        "TechLevel": "01",
+        "kCost": 1.5,
+        "mWeaponDamage": "1.00,1.10,1.20,1.30,1.40,1.60,1.90,2.30"
+      },
+      "availability": "waFree"
+    },
+    "W02": {
+      "n": 2,
+      "item_type_index": 51,
+      "name_ru": "Осколочное орудие",
+      "name_en": "Fragmentation Cannon",
+      "stats": {
+        "AverageRadius": "0240",
+        "AverageSize": "040",
+        "DamageSet": "Splinter",
+        "MaxDamage": "025",
+        "MinDamage": "015",
+        "MiningFactor": "5",
+        "ShotType": "Normal",
+        "Speed": "060",
+        "TechLevel": "02",
+        "kCost": 2.5,
+        "mWeaponDamage": "1.00,1.20,1.40,1.60,1.80,2.00,2.20,2.40"
+      },
+      "availability": "waFree"
+    },
+    "W03": {
+      "n": 3,
+      "item_type_index": 52,
+      "name_ru": "Лезка",
+      "name_en": "Flux",
+      "stats": {
+        "AverageRadius": "0350",
+        "AverageSize": "050",
+        "DamageSet": "Energy",
+        "MaxDamage": "024",
+        "MinDamage": "008",
+        "MiningFactor": "4",
+        "ShotType": "Normal",
+        "Speed": "080",
+        "TechLevel": "03",
+        "kCost": 3.5,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.50,2.00"
+      },
+      "availability": "waFree"
+    },
+    "W04": {
+      "n": 4,
+      "item_type_index": 53,
+      "name_ru": "Ракетомет",
+      "name_en": "Missile Launcher",
+      "stats": {
+        "AverageRadius": "0500",
+        "AverageSize": "020",
+        "DamageSet": "Missile",
+        "MaxDamage": "012",
+        "MinDamage": "010",
+        "MiningFactor": "6",
+        "MissileChanceToBeHit": "50",
+        "MissileMaxSpeed": "1200",
+        "MissileMinSpeed": "600",
+        "MissileRadius": "1000",
+        "ShotType": "Rocket3",
+        "Speed": "000",
+        "TechLevel": "04",
+        "kCost": 4.0,
+        "mWeaponDamage": "1.00,1.15,1.30,1.45,1.60,1.75,1.90,2.05"
+      },
+      "availability": "waFree"
+    },
+    "W05": {
+      "n": 5,
+      "item_type_index": 54,
+      "name_ru": "Третон",
+      "name_en": "Treton",
+      "stats": {
+        "AverageRadius": "0380",
+        "AverageSize": "030",
+        "DamageSet": "Energy,Decelerate,Drain",
+        "MaxDamage": "010",
+        "MinDamage": "005",
+        "MiningFactor": "1",
+        "ShotType": "Normal",
+        "Speed": "085",
+        "TechLevel": "04",
+        "kCost": 3.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.40,1.50"
+      },
+      "availability": "waFree"
+    },
+    "W06": {
+      "n": 6,
+      "item_type_index": 55,
+      "name_ru": "Волновой фазер",
+      "name_en": "Wave Phaser",
+      "stats": {
+        "AverageRadius": "0240",
+        "AverageSize": "040",
+        "DamageSet": "Energy",
+        "MaxDamage": "030",
+        "MinDamage": "020",
+        "MiningFactor": "6",
+        "ShotType": "Chain3",
+        "Speed": "090",
+        "TechLevel": "05",
+        "kCost": 5.5,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.50,1.80"
+      },
+      "availability": "waFree"
+    },
+    "W07": {
+      "n": 7,
+      "item_type_index": 56,
+      "name_ru": "Потоковый бластер",
+      "name_en": "Flow Blaster",
+      "stats": {
+        "AverageRadius": "0340",
+        "AverageSize": "060",
+        "DamageSet": "Splinter",
+        "MaxDamage": "040",
+        "MinDamage": "010",
+        "MiningFactor": "5",
+        "ShotType": "Normal",
+        "Speed": "075",
+        "TechLevel": "05",
+        "kCost": 20.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.50,1.70"
+      },
+      "availability": "waFree"
+    },
+    "W08": {
+      "n": 8,
+      "item_type_index": 57,
+      "name_ru": "Электронный резак",
+      "name_en": "Electronic Cutter",
+      "stats": {
+        "AverageRadius": "0330",
+        "AverageSize": "030",
+        "DamageSet": "Energy,Destruct",
+        "MaxDamage": "035",
+        "MinDamage": "005",
+        "MiningFactor": "2",
+        "ShotType": "Normal",
+        "Speed": "070",
+        "TechLevel": "06",
+        "kCost": 6.0,
+        "mWeaponDamage": "1.00,1.10,1.20,1.30,1.40,1.50,1.60,1.70"
+      },
+      "availability": "waFree"
+    },
+    "W09": {
+      "n": 9,
+      "item_type_index": 58,
+      "name_ru": "Мультирезонатор",
+      "name_en": "Multiresonator",
+      "stats": {
+        "AverageRadius": "0300",
+        "AverageSize": "070",
+        "DamageSet": "Splinter",
+        "MaxDamage": "045",
+        "MinDamage": "020",
+        "MiningFactor": "6",
+        "SecondaryDamageRadius": "100",
+        "ShotType": "Splash",
+        "Speed": "050",
+        "TechLevel": "06",
+        "kCost": 30.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.35,1.40"
+      },
+      "availability": "waFree"
+    },
+    "W10": {
+      "n": 10,
+      "item_type_index": 59,
+      "name_ru": "Атомный визион",
+      "name_en": "Atomic Vision",
+      "stats": {
+        "AverageRadius": "0320",
+        "AverageSize": "080",
+        "DamageSet": "Energy",
+        "MaxDamage": "045",
+        "MinDamage": "030",
+        "MiningFactor": "6",
+        "SecondaryDamageRadius": "100",
+        "ShotType": "Splash",
+        "Speed": "055",
+        "TechLevel": "07",
+        "kCost": 25.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.35,1.40"
+      },
+      "availability": "waFree"
+    },
+    "W11": {
+      "n": 11,
+      "item_type_index": 60,
+      "name_ru": "Дезинтегратор",
+      "name_en": "Disintegrator",
+      "stats": {
+        "AverageRadius": "0380",
+        "AverageSize": "090",
+        "DamageSet": "Energy",
+        "MaxDamage": "050",
+        "MinDamage": "025",
+        "MiningFactor": "4",
+        "ShotType": "Normal",
+        "Speed": "095",
+        "TechLevel": "07",
+        "kCost": 50.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.35,1.40"
+      },
+      "availability": "waFree"
+    },
+    "W12": {
+      "n": 12,
+      "item_type_index": 61,
+      "name_ru": "Турбогравир",
+      "name_en": "Turbogravitron",
+      "stats": {
+        "AverageRadius": "0320",
+        "AverageSize": "100",
+        "DamageSet": "Energy",
+        "MaxDamage": "060",
+        "MinDamage": "040",
+        "MiningFactor": "2",
+        "SecondaryDamageRadius": "200",
+        "ShotType": "Exploder",
+        "Speed": "100",
+        "TechLevel": "08",
+        "kCost": 70.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.35,1.40"
+      },
+      "availability": "waFree"
+    },
+    "W13": {
+      "n": 13,
+      "item_type_index": 62,
+      "name_ru": "ИМХО-9000",
+      "name_en": "IMHO-9000",
+      "stats": {
+        "AverageRadius": "0300",
+        "AverageSize": "080",
+        "DamageSet": "Splinter,Destruct",
+        "MaxDamage": "030",
+        "MinDamage": "020",
+        "MiningFactor": "6",
+        "ShotType": "AreaDamage",
+        "Speed": "040",
+        "TechLevel": "09",
+        "kCost": 75.0,
+        "mWeaponDamage": "1.00,1.10,1.25,1.40,1.80,2.20,2.60,3.00"
+      },
+      "availability": "waNotSoldAndNodeRepair"
+    },
+    "W14": {
+      "n": 14,
+      "item_type_index": 63,
+      "name_ru": "Вертикс",
+      "name_en": "Vertix",
+      "stats": {
+        "AverageRadius": "0330",
+        "AverageSize": "110",
+        "DamageSet": "Energy",
+        "MaxDamage": "040",
+        "MinDamage": "018",
+        "MiningFactor": "6",
+        "ShotType": "AreaDamage",
+        "Speed": "045",
+        "TechLevel": "09",
+        "kCost": 90.0,
+        "mWeaponDamage": "1.00,1.10,1.25,1.40,1.80,2.20,2.60,3.00"
+      },
+      "availability": "waNotSoldAndNodeRepair"
+    },
+    "W15": {
+      "n": 15,
+      "item_type_index": 64,
+      "name_ru": "Торпедный аппарат",
+      "name_en": "Torpedo Tube",
+      "stats": {
+        "AverageRadius": "0800",
+        "AverageSize": "060",
+        "DamageSet": "Missile",
+        "MaxDamage": "030",
+        "MinDamage": "025",
+        "MiningFactor": "6",
+        "MissileChanceToBeHit": "33",
+        "MissileMaxSpeed": "1000",
+        "MissileMinSpeed": "600",
+        "MissileRadius": "1200",
+        "SecondaryDamageRadius": "100",
+        "ShotType": "Torpedo",
+        "Speed": "005",
+        "TechLevel": "08",
+        "kCost": 52.5,
+        "mWeaponDamage": "1.00,1.20,1.40,1.70,2.00,2.40,2.80,3.20"
+      },
+      "availability": "waNotSoldAndNodeRepair"
+    },
+    "W16": {
+      "n": 16,
+      "item_type_index": 65,
+      "name_ru": "Эсодафер",
+      "name_en": "Esodapher",
+      "stats": {
+        "AverageRadius": "0275",
+        "AverageSize": "060",
+        "DamageSet": "Splinter,Acid,NoDelta",
+        "MaxDamage": "030",
+        "MinDamage": "025",
+        "MiningFactor": "5",
+        "ShotType": "Normal",
+        "Speed": "050",
+        "TechLevel": "07",
+        "kCost": 30.0,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.35,1.45,1.60"
+      },
+      "availability": "waPirateOnly"
+    },
+    "W17": {
+      "n": 17,
+      "item_type_index": 66,
+      "name_ru": "Кафаситор",
+      "name_en": "Caphasitor",
+      "stats": {
+        "AverageRadius": "0330",
+        "AverageSize": "050",
+        "DamageSet": "Energy,Shock",
+        "MaxDamage": "035",
+        "MinDamage": "001",
+        "MiningFactor": "2",
+        "ShotType": "Normal",
+        "Speed": "070",
+        "TechLevel": "03",
+        "kCost": 7.5,
+        "mWeaponDamage": "1.00,1.10,1.15,1.20,1.25,1.30,1.50,2.00"
+      },
+      "availability": "waPirateOnly"
+    },
+    "W18": {
+      "n": 18,
+      "item_type_index": 67,
+      "name_ru": "Лирекрон",
+      "name_en": "Lirecron",
+      "stats": {
+        "AverageRadius": "0300",
+        "AverageSize": "030",
+        "DamageSet": "Missile,Magnetic",
+        "MaxDamage": "008",
+        "MinDamage": "006",
+        "MiningFactor": "6",
+        "MissileChanceToBeHit": "80",
+        "MissileMaxSpeed": "1600",
+        "MissileMinSpeed": "800",
+        "MissileRadius": "600",
+        "ShotType": "Rocket5",
+        "Speed": "000",
+        "TechLevel": "05",
+        "kCost": 20.0,
+        "mWeaponDamage": "1.00,1.05,1.10,1.20,1.30,1.45,1.60,1.80"
+      },
+      "availability": "waPirateOnly"
+    }
+  }
+}

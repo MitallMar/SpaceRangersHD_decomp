@@ -1,0 +1,407 @@
+{
+  "equipment_size_factors": [
+    2.0,
+    1.5,
+    1.0,
+    0.7,
+    0.5
+  ],
+  "equipment_size_factor_note": "indices 1..5; typical generated Weight = round(base_size * factor), often 0.5x..2.0x base",
+  "level_letters": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H"
+  ],
+  "owner_names": [
+    "Maloc",
+    "Peleng",
+    "People",
+    "Fei",
+    "Gaal",
+    "Kling",
+    "None",
+    "PirateClan"
+  ],
+  "owner_fuel_factors": {
+    "Maloc": 0.7,
+    "Peleng": 0.9,
+    "People": 1.0,
+    "Fei": 1.15,
+    "Gaal": 1.3,
+    "Kling": 1.0,
+    "None": 1.0,
+    "PirateClan": 0.8
+  },
+  "classes": {
+    "engine": {
+      "label_ru": "Двигатель",
+      "label_en": "Engine",
+      "item_type_index": 44,
+      "item_type_enum": "t_Engine",
+      "base_size": 40,
+      "name_template_ru": "<Type> двигатель",
+      "name_template_en": "<Type> engine",
+      "short_name_ru": "Двигатель",
+      "text_ru": "Позволяет развивать скорость до <Speed> единиц и совершать гиперпрыжок на <Parsec> парсек.",
+      "types_ru": {
+        "1": "Нырковый",
+        "2": "Сингулярный",
+        "3": "Жабродюзный",
+        "4": "Потоковый",
+        "5": "Сплэшевый",
+        "6": "Гравитонный",
+        "7": "Стансерный",
+        "8": "Темпоральный"
+      },
+      "types_en": {
+        "1": "Diving",
+        "2": "Singular",
+        "3": "Gillnozzle",
+        "4": "Flow",
+        "5": "Splash",
+        "6": "Graviton",
+        "7": "Stensor",
+        "8": "Temporal"
+      },
+      "arrays": {
+        "ForsageCoef": 2.0,
+        "mJump": [
+          17.0,
+          19.0,
+          21.0,
+          25.0,
+          29.0,
+          33.0,
+          37.0,
+          41.0
+        ],
+        "mSpeed": [
+          400.0,
+          450.0,
+          500.0,
+          600.0,
+          700.0,
+          800.0,
+          900.0,
+          1000.0
+        ]
+      },
+      "arrays_raw": {
+        "ForsageCoef": "2.0",
+        "mJump": "17,19,21,25,29,33,37,41",
+        "mSpeed": "400,450,500,600,700,800,900,1000"
+      }
+    },
+    "fuel_tank": {
+      "label_ru": "Топливный бак",
+      "label_en": "FuelTanks",
+      "item_type_index": 43,
+      "item_type_enum": "t_FuelTanks",
+      "base_size": 40,
+      "name_template_ru": "<Type> топливный бак",
+      "name_template_en": "<Type> fuel tank",
+      "short_name_ru": "Топливный бак",
+      "text_ru": "Вместимость бака <Capacity>. Количество топлива <Fuel> единиц.",
+      "types_ru": {
+        "1": "Гипержидкостный",
+        "2": "Конденсатный",
+        "3": "Редукционный",
+        "4": "Протопузырчатый",
+        "5": "Позиционный",
+        "6": "Эндокластерный",
+        "7": "Гироскопический",
+        "8": "Текриновый"
+      },
+      "types_en": {
+        "1": "Hyperliquid",
+        "2": "Condensed",
+        "3": "Reductional",
+        "4": "Protovesicular",
+        "5": "Positional",
+        "6": "Endoclustered",
+        "7": "Gyroscopic",
+        "8": "Tecronic"
+      },
+      "arrays": {
+        "mCapacity": [
+          10.0,
+          15.0,
+          20.0,
+          25.0,
+          30.0,
+          35.0,
+          40.0,
+          45.0
+        ]
+      },
+      "arrays_raw": {
+        "mCapacity": "10,15,20,25,30,35,40,45"
+      }
+    },
+    "radar": {
+      "label_ru": "Радар",
+      "label_en": "Radar",
+      "item_type_index": 45,
+      "item_type_enum": "t_Radar",
+      "base_size": 30,
+      "name_template_ru": "<Type> радар",
+      "name_template_en": "<Type> radar",
+      "short_name_ru": "Радар",
+      "text_ru": "Получает информацию об объектах на расстоянии до <Radius> млн. км.",
+      "types_ru": {
+        "1": "Волновой",
+        "2": "Субтрансферный",
+        "3": "Октонный",
+        "4": "Пучковый",
+        "5": "Катаурный",
+        "6": "Нейропоточный",
+        "7": "Этановый",
+        "8": "Нуль-контактный"
+      },
+      "types_en": {
+        "1": "Undular",
+        "2": "Subtransfer",
+        "3": "Octonic",
+        "4": "Fascicular",
+        "5": "Cathauric",
+        "6": "Neurolinear",
+        "7": "Ethane",
+        "8": "Zero-contact"
+      },
+      "arrays": {
+        "mRadius": [
+          1200.0,
+          1400.0,
+          1600.0,
+          1800.0,
+          2100.0,
+          2400.0,
+          2700.0,
+          3000.0
+        ]
+      },
+      "arrays_raw": {
+        "mRadius": "1200,1400,1600,1800,2100,2400,2700,3000"
+      }
+    },
+    "scanner": {
+      "label_ru": "Сканер",
+      "label_en": "Scaner",
+      "item_type_index": 46,
+      "item_type_enum": "t_Scaner",
+      "base_size": 30,
+      "name_template_ru": "<Type> сканер",
+      "name_template_en": "<Type> scanner",
+      "short_name_ru": "Сканер",
+      "text_ru": "Сканирует объекты, защитное поле которых менее <Percent>%",
+      "types_ru": {
+        "1": "Трассионный",
+        "2": "Вортексный",
+        "3": "Нейрощупный",
+        "4": "Молекулярный",
+        "5": "Коллоидный",
+        "6": "Текторный",
+        "7": "Деатомарный",
+        "8": "Кванторный"
+      },
+      "types_en": {
+        "1": "Tracer",
+        "2": "Vortex",
+        "3": "Neuroprobic",
+        "4": "Molecular",
+        "5": "Colloidal",
+        "6": "Tecoral",
+        "7": "Deatomic",
+        "8": "Quantifying"
+      },
+      "arrays": {},
+      "arrays_raw": {}
+    },
+    "repair_robot": {
+      "label_ru": "Дроид",
+      "label_en": "RepairRobot",
+      "item_type_index": 47,
+      "item_type_enum": "t_RepairRobot",
+      "base_size": 40,
+      "name_template_ru": "<Type> дроид",
+      "name_template_en": "<Type> droid",
+      "short_name_ru": "Дроид",
+      "text_ru": "Восстанавливает <RecoverHitPoints> единиц поврежденной обшивки.",
+      "types_ru": {
+        "1": "Биотический",
+        "2": "Суспензорный",
+        "3": "Трекинговый",
+        "4": "Стволовой",
+        "5": "Болидный",
+        "6": "Тензорный",
+        "7": "Штифтовый",
+        "8": "Дуплексный"
+      },
+      "types_en": {
+        "1": "Biotic",
+        "2": "Suspensory",
+        "3": "Tracking",
+        "4": "Tubular",
+        "5": "Bolide",
+        "6": "Tensor",
+        "7": "Dowel",
+        "8": "Duplex"
+      },
+      "arrays": {
+        "mRepair": [
+          10.0,
+          15.0,
+          20.0,
+          25.0,
+          30.0,
+          40.0,
+          50.0,
+          60.0
+        ]
+      },
+      "arrays_raw": {
+        "mRepair": "10,15,20,25,30,40,50,60"
+      }
+    },
+    "cargo_hook": {
+      "label_ru": "Захват",
+      "label_en": "CargoHook",
+      "item_type_index": 48,
+      "item_type_enum": "t_CargoHook",
+      "base_size": 40,
+      "name_template_ru": "<Type> захват",
+      "name_template_en": "<Type> gripper",
+      "short_name_ru": "Захват",
+      "text_ru": "Захватывает небольшие объекты размером до <PickUpSize> единиц на расстоянии <Radius>.",
+      "types_ru": {
+        "1": "Активаторный",
+        "2": "Телекинетический",
+        "3": "Плазмонитевый",
+        "4": "Эктогенный",
+        "5": "Пьезотронный",
+        "6": "Эриметроидный",
+        "7": "Оптоволновой",
+        "8": "Микротональный"
+      },
+      "types_en": {
+        "1": "Activating",
+        "2": "Telekinetic",
+        "3": "Plasmathread",
+        "4": "Ectogenic",
+        "5": "Piezotropic",
+        "6": "Erimetric",
+        "7": "Optoundular",
+        "8": "Microtonal"
+      },
+      "arrays": {
+        "mMass": [
+          40.0,
+          50.0,
+          60.0,
+          80.0,
+          90.0,
+          100.0,
+          150.0,
+          500.0
+        ],
+        "mRadius": [
+          100.0,
+          110.0,
+          120.0,
+          130.0,
+          140.0,
+          150.0,
+          175.0,
+          200.0
+        ],
+        "mSpeedClose": [
+          3.0,
+          4.0,
+          4.0,
+          5.0,
+          6.0,
+          6.0,
+          7.0,
+          8.0
+        ],
+        "mSpeedFar": [
+          1.0,
+          1.0,
+          2.0,
+          3.0,
+          3.0,
+          4.0,
+          5.0,
+          7.0
+        ]
+      },
+      "arrays_raw": {
+        "mMass": "40,50,60,80,90,100,150,500",
+        "mRadius": "100,110,120,130,140,150,175,200",
+        "mSpeedClose": "3,4,4,5,6,6,7,8",
+        "mSpeedFar": "1,1,2,3,3,4,5,7"
+      }
+    },
+    "def_generator": {
+      "label_ru": "Генератор защиты",
+      "label_en": "DefGenerator",
+      "item_type_index": 49,
+      "item_type_enum": "t_DefGenerator",
+      "base_size": 40,
+      "name_template_ru": "<Type> генератор защиты",
+      "name_template_en": "<Type> shield generator",
+      "short_name_ru": "Генератор защиты",
+      "text_ru": "Блокирует <Percent>% наносимого ущерба.",
+      "types_ru": {
+        "1": "Коротковолновый",
+        "2": "Поляризующий",
+        "3": "Мезонный",
+        "4": "Сетчатый",
+        "5": "Полигональный",
+        "6": "Зональный",
+        "7": "Микроуровневый",
+        "8": "Ультраплазменный"
+      },
+      "types_en": {
+        "1": "Shortwave",
+        "2": "Polarizing",
+        "3": "Mesonic",
+        "4": "Mesh",
+        "5": "Polygon",
+        "6": "Zone",
+        "7": "Microlevel",
+        "8": "Ultraplasmic"
+      },
+      "arrays": {
+        "mDef": [
+          0.1,
+          0.13,
+          0.16,
+          0.19,
+          0.22,
+          0.25,
+          0.28,
+          0.31
+        ]
+      },
+      "arrays_raw": {
+        "mDef": "0.10,0.13,0.16, 0.19, 0.22, 0.25, 0.28, 0.31"
+      }
+    }
+  },
+  "cost_formulas": {
+    "engine": "RoundAndTruncateToTens(RemapClamped(EngineBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "fuel_tank": "RoundAndTruncateToTens(Weight/FuelTanksBaseSize * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "radar": "RoundAndTruncateToTens(RemapClamped(RadarBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "scanner": "RoundAndTruncateToTens(RemapClamped(ScannerBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "repair_robot": "RoundAndTruncateToTens(RemapClamped(RepairRobotBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "cargo_hook": "RoundAndTruncateToTens(RemapClamped(CargoHookBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "def_generator": "RoundAndTruncateToTens(RemapClamped(DefGeneratorBaseSize/Weight,0.5,2,1,2) * (Level*Level) * 500 * OwnerInfo[Owner].FuelPriceFactor)",
+    "weapon": "RoundAndTruncateToTens(RemapClamped(Weapon.AverageSize/Weight,0.5,2,1,2) * RemapClamped(Level,1,8,1,4) * Weapon.CostFactor * 250 * OwnerInfo[Owner].FuelPriceFactor)"
+  }
+}

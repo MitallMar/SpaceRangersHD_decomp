@@ -1,0 +1,9 @@
+﻿n,name_ru,name_buy_ru,name_en,text_ru,text_en
+1,Продукты,Продукты,Foodstuffs,"Различные съедобные товары, упакованные в тетрогенные упаковки.","All manner of edible goods, sealed in tetrogenic packaging."
+2,Медикаменты,Медикаменты,Medical Supplies,"Продукция, служащая для лечения и профилактики заболеваний.",Products designed to treat and prevent illnesses.
+3,Техника,Технику,Technics,"Предметы электроники, бытовой и производственной техники.",Electronic equipment and appliances for personal and industrial use.
+4,Роскошь,Роскошь,Luxury,"Драгоценности, произведения искусства и другие предметы роскоши.","Jewelry, works of art and other items of indulgence."
+5,Минералы,Минералы,Minerals,"Минералы, ценные металлы и прочие редкие элементы.","Minerals, precious metals and other rare elements."
+6,Алкоголь,Алкоголь,Alcohol,Винно-водочные изделия и прочая слабонаркотическая продукция.,Spirits and other low-toxicity products.
+7,Оружие,Оружие,Weapons,"Всевозможные виды оружия: холодное, ручное, ядерное, психотропное и прочее.","All manner of weapons: edged, hand-held, nuclear, psychotropic, etc."
+8,Наркотики,Наркотики,Narcotics,Запрещенные гаостимуляторы и прочая наркотическая продукция.,Banned gaostimulators and other controlled substances.

@@ -1,0 +1,47 @@
+{
+  "game": "Space Rangers HD: A War Apart",
+  "build": "2.1.2500a",
+  "lang": "Rus (primary) + Eng (names/descriptions)",
+  "sources": {
+    "Lang_rus": {
+      "file": "C:\\Deepseek\\sr_hd_ref\\game\\CFG\\Rus\\Lang.dat",
+      "size": 907540,
+      "outer_size_matches": true,
+      "payload_crc_ok": true,
+      "declared_uncompressed": 4573155,
+      "uncompressed": 4573155,
+      "sha256": "57404cb0a8c58eb869faf60b305dae4bf519c1a46994fd2d59f5df955e2d4943"
+    },
+    "Lang_eng": {
+      "file": "C:\\Deepseek\\sr_hd_ref\\game\\CFG\\Eng\\Lang.dat",
+      "size": 867016,
+      "outer_size_matches": true,
+      "payload_crc_ok": true,
+      "declared_uncompressed": 4751656,
+      "uncompressed": 4751656,
+      "sha256": "bf870591e96e0f57451b4bac829c43d866972ba093fddd9045ad131b1a99c435"
+    }
+  },
+  "counts": {
+    "item_types": 76,
+    "hull_series": 89,
+    "hull_series_plus_oldfag": 90,
+    "hull_canonical_names": 56,
+    "equipment_levels": 56,
+    "weapons": 18,
+    "micromodules": 274,
+    "micromodule_config_entries": 276,
+    "artifacts": 32,
+    "artifact_numeric_values": 70,
+    "goods": 8,
+    "satellites": 6,
+    "useless_items": 157
+  },
+  "notes": [
+    "Derived catalogue only; raw game files are not included.",
+    "Equipment, hulls and weapons are parametric: see GENERATION.md / generator.py.",
+    "Micromodules and artifacts are static templates; instance cost/weight may be generated.",
+    "ItemTypeNames[71] == 'Nod' although enum t_MicroModule = 71; documented in item_types.csv.",
+    "No ship-equipment type named 'камера' exists in the item enum/config; see item_types.csv for all 76 types."
+  ]
+}

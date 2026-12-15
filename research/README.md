@@ -3,9 +3,10 @@
 Research notes for the GOG release **Space Rangers HD: A War Apart 2.1.2500a**
 («Космические рейнджеры HD: Революция»).
 
-This folder contains only our own notes and scripts. **No game files, no raw
-save files, and no extracted game data are included.** The reference tables and
-formulas are still work in progress; this is the build/save-format groundwork.
+This folder contains only our own notes, scripts and derived catalogues.
+**No game files and no raw save files are included.** The item catalogue is in
+[`items/`](items/README.md) (derived CSV/JSON only, no raw game data). The full
+economy reference is still work in progress.
 
 ## Build identification
 
@@ -66,13 +67,21 @@ python scripts/hash_tree.py SRC_DIR COPY_DIR OUT_PREFIX
 
 `read_save.py` uses only the Python standard library.
 
+## Item catalogue
+
+`items/` contains the extracted equipment, weapon, hull, micromodule and
+artifact catalogue for this build, plus a reference stat generator and
+generation notes. `Lang.dat` is decoded for this catalogue. Start with
+[`items/README.md`](items/README.md) and [`items/GENERATION.md`](items/GENERATION.md).
+
 ## Caveats
 
 - All four saves belong to one campaign (`generation_seed = 257492953`);
   independent worlds are still needed for dynamics.
 - Quest amounts (`3000`, `3200`, `5330`, `8320` cr) were read from persistent
   message text. They have **not** yet been checked against the `QuestTuning`
-  formula (`Lang.dat` is not decoded in this branch yet).
+  formula. `Lang.dat` is decoded for the item catalogue, so this check is now
+  unblocked.
 - Charisma is reported as the **base** skill. Effective charisma includes
   equipment/status bonuses and has not been computed here.
 - The build notes / save parser are preliminary and may change as the economy

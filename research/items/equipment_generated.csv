@@ -1,0 +1,57 @@
+﻿class,name_ru,level,letter,weight_reference,cost_reference,stats
+engine,Нырковый двигатель,1,A,40,660,"{'speed': 400, 'jump': 17}"
+engine,Сингулярный двигатель,2,B,40,2660,"{'speed': 450, 'jump': 19}"
+engine,Жабродюзный двигатель,3,C,40,6000,"{'speed': 500, 'jump': 21}"
+engine,Потоковый двигатель,4,D,40,10660,"{'speed': 600, 'jump': 25}"
+engine,Сплэшевый двигатель,5,E,40,16660,"{'speed': 700, 'jump': 29}"
+engine,Гравитонный двигатель,6,F,40,24000,"{'speed': 800, 'jump': 33}"
+engine,Стансерный двигатель,7,G,40,32660,"{'speed': 900, 'jump': 37}"
+engine,Темпоральный двигатель,8,H,40,42660,"{'speed': 1000, 'jump': 41}"
+fuel_tank,Гипержидкостный топливный бак,1,A,40,500,"{'capacity': 30, 'capacity_base': 10}"
+fuel_tank,Конденсатный топливный бак,2,B,40,2000,"{'capacity': 35, 'capacity_base': 15}"
+fuel_tank,Редукционный топливный бак,3,C,40,4500,"{'capacity': 40, 'capacity_base': 20}"
+fuel_tank,Протопузырчатый топливный бак,4,D,40,8000,"{'capacity': 45, 'capacity_base': 25}"
+fuel_tank,Позиционный топливный бак,5,E,40,12500,"{'capacity': 50, 'capacity_base': 30}"
+fuel_tank,Эндокластерный топливный бак,6,F,40,18000,"{'capacity': 55, 'capacity_base': 35}"
+fuel_tank,Гироскопический топливный бак,7,G,40,24500,"{'capacity': 60, 'capacity_base': 40}"
+fuel_tank,Текриновый топливный бак,8,H,40,32000,"{'capacity': 65, 'capacity_base': 45}"
+radar,Волновой радар,1,A,30,660,{'range': 1200}
+radar,Субтрансферный радар,2,B,30,2660,{'range': 1400}
+radar,Октонный радар,3,C,30,6000,{'range': 1600}
+radar,Пучковый радар,4,D,30,10660,{'range': 1800}
+radar,Катаурный радар,5,E,30,16660,{'range': 2100}
+radar,Нейропоточный радар,6,F,30,24000,{'range': 2400}
+radar,Этановый радар,7,G,30,32660,{'range': 2700}
+radar,Нуль-контактный радар,8,H,30,42660,{'range': 3000}
+scanner,Трассионный сканер,1,A,30,660,"{'scan_power': 11, 'mDef_at_level': 0.1}"
+scanner,Вортексный сканер,2,B,30,2660,"{'scan_power': 14, 'mDef_at_level': 0.13}"
+scanner,Нейрощупный сканер,3,C,30,6000,"{'scan_power': 17, 'mDef_at_level': 0.16}"
+scanner,Молекулярный сканер,4,D,30,10660,"{'scan_power': 20, 'mDef_at_level': 0.19}"
+scanner,Коллоидный сканер,5,E,30,16660,"{'scan_power': 23, 'mDef_at_level': 0.22}"
+scanner,Текторный сканер,6,F,30,24000,"{'scan_power': 26, 'mDef_at_level': 0.25}"
+scanner,Деатомарный сканер,7,G,30,32660,"{'scan_power': 29, 'mDef_at_level': 0.28}"
+scanner,Кванторный сканер,8,H,30,42660,"{'scan_power': 32, 'mDef_at_level': 0.31}"
+repair_robot,Биотический дроид,1,A,40,660,{'repair_points': 10}
+repair_robot,Суспензорный дроид,2,B,40,2660,{'repair_points': 15}
+repair_robot,Трекинговый дроид,3,C,40,6000,{'repair_points': 20}
+repair_robot,Стволовой дроид,4,D,40,10660,{'repair_points': 25}
+repair_robot,Болидный дроид,5,E,40,16660,{'repair_points': 30}
+repair_robot,Тензорный дроид,6,F,40,24000,{'repair_points': 40}
+repair_robot,Штифтовый дроид,7,G,40,32660,{'repair_points': 50}
+repair_robot,Дуплексный дроид,8,H,40,42660,{'repair_points': 60}
+cargo_hook,Активаторный захват,1,A,40,660,"{'pickup_power': 40, 'range': 100, 'min_pull_speed': 1.0, 'max_pull_speed': 3.0}"
+cargo_hook,Телекинетический захват,2,B,40,2660,"{'pickup_power': 50, 'range': 110, 'min_pull_speed': 1.0, 'max_pull_speed': 4.0}"
+cargo_hook,Плазмонитевый захват,3,C,40,6000,"{'pickup_power': 60, 'range': 120, 'min_pull_speed': 2.0, 'max_pull_speed': 4.0}"
+cargo_hook,Эктогенный захват,4,D,40,10660,"{'pickup_power': 80, 'range': 130, 'min_pull_speed': 3.0, 'max_pull_speed': 5.0}"
+cargo_hook,Пьезотронный захват,5,E,40,16660,"{'pickup_power': 90, 'range': 140, 'min_pull_speed': 3.0, 'max_pull_speed': 6.0}"
+cargo_hook,Эриметроидный захват,6,F,40,24000,"{'pickup_power': 100, 'range': 150, 'min_pull_speed': 4.0, 'max_pull_speed': 6.0}"
+cargo_hook,Оптоволновой захват,7,G,40,32660,"{'pickup_power': 150, 'range': 175, 'min_pull_speed': 5.0, 'max_pull_speed': 7.0}"
+cargo_hook,Микротональный захват,8,H,40,42660,"{'pickup_power': 500, 'range': 200, 'min_pull_speed': 7.0, 'max_pull_speed': 8.0}"
+def_generator,Коротковолновый генератор защиты,1,A,40,660,"{'damage_reduction_percent': 10, 'damage_factor': 0.9}"
+def_generator,Поляризующий генератор защиты,2,B,40,2660,"{'damage_reduction_percent': 13, 'damage_factor': 0.87}"
+def_generator,Мезонный генератор защиты,3,C,40,6000,"{'damage_reduction_percent': 16, 'damage_factor': 0.84}"
+def_generator,Сетчатый генератор защиты,4,D,40,10660,"{'damage_reduction_percent': 19, 'damage_factor': 0.81}"
+def_generator,Полигональный генератор защиты,5,E,40,16660,"{'damage_reduction_percent': 22, 'damage_factor': 0.78}"
+def_generator,Зональный генератор защиты,6,F,40,24000,"{'damage_reduction_percent': 25, 'damage_factor': 0.75}"
+def_generator,Микроуровневый генератор защиты,7,G,40,32660,"{'damage_reduction_percent': 28, 'damage_factor': 0.72}"
+def_generator,Ультраплазменный генератор защиты,8,H,40,42660,"{'damage_reduction_percent': 31, 'damage_factor': 0.69}"

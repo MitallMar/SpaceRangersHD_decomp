@@ -1,0 +1,54 @@
+{
+  "config_entry_count": 276,
+  "item_count": 274,
+  "metadata_entries": {
+    "AddToItem": "Установить <ModuleName> в <ItemName>?",
+    "Name": "Микромодуль"
+  },
+  "defaults": {
+    "priority": 100,
+    "cost_percent": 100,
+    "size_percent": 100,
+    "fragility_percent": 100
+  },
+  "semantics": {
+    "cost_percent": "percent multiplier applied to host equipment cost; 100 = no change; default 100",
+    "size_percent": "percent multiplier applied to host equipment weight/size; 100 = no change; default 100",
+    "fragility_percent": "percent multiplier applied to host equipment fragility; 100 = no change; default 100",
+    "priority": "selection weight / node-value input; default 100",
+    "special": "1 marks a special-slot module / special hull tuning",
+    "bonus_columns": [
+      "bonDef",
+      "bonDroid",
+      "bonExtraAkrinEff",
+      "bonExtraAkrinPenalty",
+      "bonFuel",
+      "bonHook",
+      "bonHookRadius",
+      "bonHull",
+      "bonJump",
+      "bonMass",
+      "bonRadar",
+      "bonScan",
+      "bonSkill1",
+      "bonSkill2",
+      "bonSkill3",
+      "bonSkill4",
+      "bonSkill5",
+      "bonSkill6",
+      "bonSlotArt",
+      "bonSlotDef",
+      "bonSlotDroid",
+      "bonSlotForsage",
+      "bonSlotHook",
+      "bonSlotRadar",
+      "bonSlotScaner",
+      "bonSlotWeapon",
+      "bonSpeed",
+      "bonWEnergy",
+      "bonWMissile",
+      "bonWRadius",
+      "bonWSplinter"
+    ]
+  }
+}
