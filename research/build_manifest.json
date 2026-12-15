@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "frozen_at": "2026-12-15T18:13:23+03:00",
+  "updated_at": "2026-12-15T19:56:48+03:00",
+  "edition": {
+    "title": "Space Rangers HD: A War Apart",
+    "title_ru": "Космические рейнджеры HD: Революция",
+    "family": "HD Revolution / A War Apart",
+    "not_mixed_with": ["Space Rangers 2: Dominators", "Space Rangers 2: Reboot"],
+    "distributor": "GOG.com",
+    "registry_display_name": "Space Rangers HD: A War Apart",
+    "registry_display_version": "2.1.2500a",
+    "gog_game_id": "1207667113",
+    "gog_build_id": "59129119023430880",
+    "installer_build": "86271",
+    "game_distributor_marker": "GOG"
+  },
+  "installer": {
+    "source_dir": "C:\\00Down\\space_rangers_hd_a_war_apart",
+    "copy_dir": "C:\\Deepseek\\sr_hd_ref\\installer",
+    "files": [
+      {"name": "setup_space_rangers_hd_a_war_apart_2.1.2500a_(86271).exe", "size": 1009568, "sha256": "fb40e93161a9c449e9b6db7806bc8583eb2e1f0cbb4d73d484896c53ecd0347b"},
+      {"name": "setup_space_rangers_hd_a_war_apart_2.1.2500a_(86271)-1.bin", "size": 2779151555, "sha256": "b21a505ae5377de2c01487a7e1d55e2f933d9590771308262db3f3df453a6e76"}
+    ],
+    "bonus": [
+      {"name": "space_rangers_hd_reference_card.zip", "size": 399356},
+      {"name": "space_rangers_hd_soundtrack.zip", "size": 207457145},
+      {"name": "space_rangers_hd_wallpaper.zip", "size": 2127703}
+    ]
+  },
+  "installed_game": {
+    "path": "D:\\games\\Space Rangers HD A War Apart",
+    "source": "GOG installer 2.1.2500a (86271); installed 2026-12-15",
+    "file_count": 2365,
+    "size_bytes": 2839545943,
+    "rangers_exe": {
+      "size": 4995584,
+      "sha256": "83300344af802bc51e64389c58f047e5afdf195c133048098be3881fae29ed98",
+      "file_version": "2.1.2500.0",
+      "product_version": "2.1.2500",
+      "company": "СНК-Games"
+    }
+  },
+  "working_copy": {
+    "path": "C:\\Deepseek\\sr_hd_ref\\game",
+    "source": "D:\\games\\Space Rangers HD A War Apart",
+    "verification": "complete tree SHA-256 comparison; identical",
+    "file_count": 2365,
+    "size_bytes": 2839545943,
+    "tree_manifest": "manifest/game_tree.sha256",
+    "comparison": "manifest/game_tree.compare.json"
+  },
+  "decompilation": {
+    "repo": "https://github.com/pakompom/SpaceRangersHD_decomp",
+    "branch": "build-2025-10-13",
+    "commit": "3700e23f079a3d51f337ba27cb3a4d1e41783ce2",
+    "submodule_pasmatch": "1e34d7c5e96dcfa9156d2dcaf99ca9637db2873c",
+    "target": {
+      "build": "2025-10-13",
+      "size": 4995584,
+      "sha256": "83300344af802bc51e64389c58f047e5afdf195c133048098be3881fae29ed98"
+    },
+    "matches_installed_exe": true,
+    "warning": "Default branch main is a different 2026-11-28 'Universe update' build (4,534,784 bytes, SHA-256 041e2e4e...); do not use main for this build."
+  },
+  "active_mods": [],
+  "mods_state": {
+    "modcfg": "ModCFG.txt: CurrentMod= (empty)",
+    "bundled_tweaks_inactive": ["German", "LeoDomikShipsUpdate15", "LeoDomikShipsUpdate30", "Spanish", "SR2LoadingScreen", "SR2PQuestStyle"]
+  },
+  "languages": {
+    "available_install_files": ["INSTALL_ENGLISH.TXT (Lang=Eng)", "INSTALL_RUSSIAN.TXT (Lang=Rus)"],
+    "cfg_eng_lang_dat": {"path": "CFG/Eng/Lang.dat", "size": 867016, "sha256": "bf870591e96e0f57451b4bac829c43d866972ba093fddd9045ad131b1a99c435"},
+    "cfg_rus_lang_dat": {"path": "CFG/Rus/Lang.dat", "size": 907540, "sha256": "57404cb0a8c58eb869faf60b305dae4bf519c1a46994fd2d59f5df955e2d4943"},
+    "active_language": {
+      "value": "russian",
+      "effective_cfg": "CFG/Rus/Lang.dat",
+      "why": "User will play in Russian. Created C:\\Users\\Admin\\Documents\\SpaceRangersHD\\Lang.txt with 'Lang=russian' (2026-12-15 18:16 MSK). Without this file the GOG build defaults SelectedLanguage to 'english' (Rangers.dpr:625) and only overrides it from Lang.txt (Rangers.dpr:627-641).",
+      "how_to_switch": "In-game settings write C:\\Users\\Admin\\Documents\\SpaceRangersHD\\Lang.txt with 'Lang=<selected>'; Russian is installed as install_russian.txt (Lang=Rus).",
+      "lang_txt": {"path": "C:\\Users\\Admin\\Documents\\SpaceRangersHD\\Lang.txt", "size": 14, "sha256": "0cb1184a60c49a67277e84777360ae72a89d7bba493cbd1e5e482938eb7969f9"}
+    }
+  },
+  "clean_vs_active": {
+    "clean_baseline": {
+      "definition": "Fresh GOG copy as delivered; no active mods, no Lang.txt, no saves, no user profile directory; CFG.TXT from the install.",
+      "cfg_txt_sha256": "6b6587e65dac7c88671d3c4e1f37f231b339a921ad60651b39446254bc284636",
+      "modcfg_sha256": "a725614b606dca552d2984011a50d9739f104c6c18dc9b1586f47e98fe1a1bc3",
+      "baseline_snapshot_dir": "manifest/baseline"
+    },
+    "active_settings": {
+      "currently": "Game has been played. Active CFG.TXT differs from the clean baseline (2560x1440, volumes 24/31, etc.); newgame.txt present (Level0..7=1, Skill1=0, Skill2=3, Race=People, UseCustomRules=False); language Russian; no active mods; four saves exist.",
+      "user_settings_present": true,
+      "language": "russian",
+      "active_cfg_txt": {"size": 1851, "sha256": "c0f05fc6db67c62f35b83594ab1269ae7d79d9e4d849ef31e6e2d76e1447dc15"},
+      "newgame_txt": {"size": 949, "sha256": "845f7de00f75cbf85c26d3974ef5e85a7a03f357d02211a354bb036e6ce7f47f"},
+      "changed_keys_vs_clean": ["VideoMode 0,0 -> 2560,1440", "SoundVolume 100 -> 24", "MusicVolume 100 -> 31", "FontDialog False -> 2", "FontQuest False -> 2", "added: CurrentVersion, FontSmooth, ForsageDeactivatePercent, QuickSaveExtraSlots, VideoMemSizeLimit, AnimMenuShip"]
+    }
+  },
+  "user_directory": {
+    "path": "C:\\Users\\Admin\\Documents\\SpaceRangersHD",
+    "exists": true,
+    "contents_now": ["Lang.txt", "CFG.TXT", "newgame.txt", "Save/", "Cache/", "########.log", "achievements.dat", "robotcomplate.dat"],
+    "contents_expected": ["Lang.txt", "Cache/", "save/"],
+    "evidence": "GR_Main.pas:4665-4687 (GetGameUserDirectory), fCfgSettings.pas:1625-1630 (Lang.txt)"
+  },
+  "saves": {
+    "location": "C:\\Users\\Admin\\Documents\\SpaceRangersHD\\Save",
+    "exists": true,
+    "format_version": "v167",
+    "count": 4,
+    "snapshot_dir": "saves/snapshot_2026-12-15_1952",
+    "snapshot_manifest": "saves/snapshot_2026-12-15_1952/snapshot_manifest.json",
+    "summary": "saves/snapshot_2026-12-15_1952/summary.json",
+    "all_crc_ok": true,
+    "all_encoded_money_match_header": true,
+    "same_campaign_generation_seed": 257492953,
+    "files": [
+      {"name": "Система Эйрон.sav", "turn": 488, "money": 5310, "average_ranger_capital": 35258, "charisma_base": 0, "base_skills": [1, 0, 0, 1, 0, 0], "difficulty": [1, 1, 1, 1, 1, 1, 1, 1], "sha256": "47475323958df056c379124b98453d31de18699787900bcb7bfc672192177f66"},
+      {"name": "Планета Шухэо.sav", "turn": 581, "money": 11989, "average_ranger_capital": 37586, "charisma_base": 1, "base_skills": [1, 0, 1, 1, 1, 0], "difficulty": [1, 1, 1, 1, 1, 1, 1, 1], "sha256": "3ecdb481ed01fbd3115d83588338517c541a9fa342d08b64cf7659e66bedda1a"},
+      {"name": "AutoSave.sav", "turn": 599, "money": 11963, "average_ranger_capital": 37838, "charisma_base": 1, "base_skills": [1, 0, 1, 1, 1, 0], "difficulty": [1, 1, 1, 1, 1, 1, 1, 1], "sha256": "f24e517acceee59038be2afc9d2a4e7b65404db88d512bd8557d65e03e9a22ea"},
+      {"name": "Планета Эзмеральда.sav", "turn": 599, "money": 11963, "average_ranger_capital": 37838, "charisma_base": 1, "base_skills": [1, 0, 1, 1, 1, 0], "difficulty": [1, 1, 1, 1, 1, 1, 1, 1], "sha256": "09fb69ed6040a798fba8cded6593fb7a66b7643612b991e78f9aaf0749622cb5"}
+    ],
+    "evidence": "fSaveManager.pas:9-11, 540, 763, 902, 909; aSaveLoad.pas:29-32,166-175,310-323; aGalaxy.pas:1127-1128,1266; aShip.pas:1152; scripts/read_save.py"
+  },
+  "prior_research": {
+    "copied_only_not_analyzed": true,
+    "files": [
+      {"name": "Space-Rangers-Research.md", "size": 68703, "sha256": "e61f8d83aaf0b79b7a1da82a0e487472baf72d2c1d4474ea07568db6f9cacb4a"},
+      {"name": "Space-Rangers-Research.docx", "size": 36754, "sha256": "06518446d8f6887d81e14ac193ed2563582fd751e28102ef91643fff9bde1c5f"},
+      {"name": "Space_Rangers_Original_Series_Research.docx", "size": 90042, "sha256": "5760edfe187ceeecb87880b9c8989e73d8f9e0b55a857c6d60ecc959b6656b4f"},
+      {"name": "Space_Rangers_Research_Chapters.zip", "size": 75298, "sha256": "495930f16e4cc982ac41e441a92b815143a2982f0903e0f6c53b1e872679b196"}
+    ]
+  },
+  "state": {
+    "game_launched": true,
+    "analysis_started": false,
+    "originals_modified": false,
+    "copy_verified_identical": true,
+    "sha256_match_decomp_target": true,
+    "active_language_set_to_russian": true,
+    "saves_untouched": true,
+    "saves_parsed": true,
+    "save_snapshot_taken": true
+  }
+}

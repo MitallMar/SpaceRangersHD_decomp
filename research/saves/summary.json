@@ -1,0 +1,258 @@
+[
+  {
+    "file": "Система Эйрон.sav",
+    "header": {
+      "magic": "RSG",
+      "version": "v167",
+      "description": "Система Эйрон",
+      "turn": 488,
+      "money": 5310,
+      "pilot": "Оскар",
+      "race_emblem": "People",
+      "end_magic": "EZ",
+      "crc_ok": true,
+      "state_size": 2366549
+    },
+    "persistent_messages": 4,
+    "save_count": 12,
+    "load_count": 0,
+    "generation_seed": 257492953,
+    "average_ranger_capital": 35258,
+    "max_ranger_wealth": 93286,
+    "difficulty": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "difficulty_by_axis": {
+      "pirate": 1,
+      "trade": 1,
+      "science": 1,
+      "repair": 1,
+      "tech": 1,
+      "quest": 1,
+      "hole": 1,
+      "balance": 1
+    },
+    "player": {
+      "ship_start": 2006538,
+      "ship_id": 5,
+      "base_skills": [
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "charisma_base": 0,
+      "node_reserve": 0,
+      "total_experience": 1270,
+      "free_experience": 1270,
+      "days_since_player_seen": 0,
+      "encoded_money": 2762301971,
+      "decoded_money": 5310,
+      "liberation_group_route_index": 0,
+      "last_processed_turn": 488,
+      "unknown_f4": 0,
+      "skills_offset": 2007524
+    }
+  },
+  {
+    "file": "Планета Шухэо.sav",
+    "header": {
+      "magic": "RSG",
+      "version": "v167",
+      "description": "Планета Шухэо",
+      "turn": 581,
+      "money": 11989,
+      "pilot": "Оскар",
+      "race_emblem": "People",
+      "end_magic": "EZ",
+      "crc_ok": true,
+      "state_size": 2400481
+    },
+    "persistent_messages": 3,
+    "save_count": 18,
+    "load_count": 0,
+    "generation_seed": 257492953,
+    "average_ranger_capital": 37586,
+    "max_ranger_wealth": 103218,
+    "difficulty": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "difficulty_by_axis": {
+      "pirate": 1,
+      "trade": 1,
+      "science": 1,
+      "repair": 1,
+      "tech": 1,
+      "quest": 1,
+      "hole": 1,
+      "balance": 1
+    },
+    "player": {
+      "ship_start": 72441,
+      "ship_id": 5,
+      "base_skills": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "charisma_base": 1,
+      "node_reserve": 0,
+      "total_experience": 3690,
+      "free_experience": 890,
+      "days_since_player_seen": 0,
+      "encoded_money": 2762299512,
+      "decoded_money": 11989,
+      "liberation_group_route_index": 0,
+      "last_processed_turn": 580,
+      "unknown_f4": 0,
+      "skills_offset": 73499
+    }
+  },
+  {
+    "file": "AutoSave.sav",
+    "header": {
+      "magic": "RSG",
+      "version": "v167",
+      "description": "Планета Эзмеральда",
+      "turn": 599,
+      "money": 11963,
+      "pilot": "Оскар",
+      "race_emblem": "People",
+      "end_magic": "EZ",
+      "crc_ok": true,
+      "state_size": 2400052
+    },
+    "persistent_messages": 3,
+    "save_count": 26,
+    "load_count": 6,
+    "generation_seed": 257492953,
+    "average_ranger_capital": 37838,
+    "max_ranger_wealth": 98003,
+    "difficulty": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "difficulty_by_axis": {
+      "pirate": 1,
+      "trade": 1,
+      "science": 1,
+      "repair": 1,
+      "tech": 1,
+      "quest": 1,
+      "hole": 1,
+      "balance": 1
+    },
+    "player": {
+      "ship_start": 1973775,
+      "ship_id": 5,
+      "base_skills": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "charisma_base": 1,
+      "node_reserve": 0,
+      "total_experience": 3690,
+      "free_experience": 890,
+      "days_since_player_seen": 0,
+      "encoded_money": 2762299414,
+      "decoded_money": 11963,
+      "liberation_group_route_index": 0,
+      "last_processed_turn": 598,
+      "unknown_f4": 0,
+      "skills_offset": 1974833
+    }
+  },
+  {
+    "file": "Планета Эзмеральда.sav",
+    "header": {
+      "magic": "RSG",
+      "version": "v167",
+      "description": "Планета Эзмеральда",
+      "turn": 599,
+      "money": 11963,
+      "pilot": "Оскар",
+      "race_emblem": "People",
+      "end_magic": "EZ",
+      "crc_ok": true,
+      "state_size": 2400090
+    },
+    "persistent_messages": 3,
+    "save_count": 27,
+    "load_count": 7,
+    "generation_seed": 257492953,
+    "average_ranger_capital": 37838,
+    "max_ranger_wealth": 98003,
+    "difficulty": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "difficulty_by_axis": {
+      "pirate": 1,
+      "trade": 1,
+      "science": 1,
+      "repair": 1,
+      "tech": 1,
+      "quest": 1,
+      "hole": 1,
+      "balance": 1
+    },
+    "player": {
+      "ship_start": 1973775,
+      "ship_id": 5,
+      "base_skills": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "charisma_base": 1,
+      "node_reserve": 0,
+      "total_experience": 3690,
+      "free_experience": 890,
+      "days_since_player_seen": 0,
+      "encoded_money": 2762299414,
+      "decoded_money": 11963,
+      "liberation_group_route_index": 0,
+      "last_processed_turn": 598,
+      "unknown_f4": 0,
+      "skills_offset": 1974833
+    }
+  }
+]
